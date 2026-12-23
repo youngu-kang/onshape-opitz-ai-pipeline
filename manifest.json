@@ -1,0 +1,236 @@
+{
+  "units": "millimeters",
+  "geometry_source": "Onshape REST API v6 (Part Studio Features, Parts, Configuration)",
+  "model_revision": {
+    "document_id": "cd77405769069876e917b992",
+    "document_name": "APSD",
+    "workspace_id": "c85982646dfd77a74797dc62",
+    "element_id": "858ca7083775f4bd45badbac",
+    "microversion_id": "18b4395529c4eba2b6009c43"
+  },
+  "part_axis": "Principal axis of rotation (Z-axis / revolve centerline)",
+  "overall_length_mm": 210.0,
+  "principal_diameters_mm": [
+    100.0,
+    70.0,
+    60.0,
+    30.0,
+    29.9
+  ],
+  "relevant_steps": [
+    {
+      "diameter_mm": 100.0,
+      "axial_length_mm": 20.0,
+      "type": "central_flange"
+    },
+    {
+      "diameter_mm": 60.0,
+      "axial_length_mm": 40.0,
+      "type": "left_step_with_R5_fillet"
+    },
+    {
+      "diameter_mm": 30.0,
+      "axial_length_mm": 20.0,
+      "type": "left_end_step"
+    }
+  ],
+  "bores_mm": [
+    {
+      "diameter_mm": 25.0,
+      "depth_mm": 40.0,
+      "type": "right_counterbore"
+    },
+    {
+      "diameter_mm": 21.0,
+      "type": "internal_step_bore"
+    },
+    {
+      "diameter_mm": 20.0,
+      "type": "through_or_inner_bore"
+    },
+    {
+      "diameter_mm": 13.0,
+      "depth_mm": 41.42,
+      "type": "left_axial_bore"
+    }
+  ],
+  "threads": [
+    {
+      "location": "right_external_shaft",
+      "threaded_length_mm": 125.0,
+      "pitch_or_callout_mm": 5.0
+    }
+  ],
+  "holes_and_auxiliary_features": [
+    {
+      "type": "axial_bolt_circle_holes",
+      "diameter_mm": 3.52,
+      "pcd_mm": 70.0
+    },
+    {
+      "type": "left_end_keyway_or_slot",
+      "width_mm": 4.1,
+      "depth_or_span_mm": 23.0
+    }
+  ],
+  "onshape_extracted_data": {
+    "feature_count": 21,
+    "part_count": 3,
+    "configuration_param_count": 0,
+    "features": [
+      {
+        "feature_id": "FzHfkJV7TaPYCQ0_0",
+        "name": "Sketch 1",
+        "type": "newSketch",
+        "suppressed": false
+      },
+      {
+        "feature_id": "Fu3nKOBdOw2k86m_0",
+        "name": "Revolve 1",
+        "type": "revolve",
+        "suppressed": false
+      },
+      {
+        "feature_id": "FQ9oTk8DrjtyEDJ_1",
+        "name": "Sketch 2",
+        "type": "newSketch",
+        "suppressed": false
+      },
+      {
+        "feature_id": "F5PVHTBTpyzx9VC_1",
+        "name": "Extrude 1",
+        "type": "extrude",
+        "suppressed": false
+      },
+      {
+        "feature_id": "Fc0qXf4Zy4lhSHC_1",
+        "name": "#featureName",
+        "type": "hole",
+        "suppressed": false
+      },
+      {
+        "feature_id": "FBJIRZPzufveWMl_1",
+        "name": "Circular pattern 1",
+        "type": "circularPattern",
+        "suppressed": false
+      },
+      {
+        "feature_id": "F3gJU7E4oBCZBBd_1",
+        "name": "#featureName",
+        "type": "hole",
+        "suppressed": false
+      },
+      {
+        "feature_id": "FNtQwA0Ybm6S770_1",
+        "name": "Helix 1",
+        "type": "helix",
+        "suppressed": false
+      },
+      {
+        "feature_id": "F165tJJghwxpENL_1",
+        "name": "Sketch 3",
+        "type": "newSketch",
+        "suppressed": false
+      },
+      {
+        "feature_id": "FSnhbNThjBgwvZD_1",
+        "name": "Sweep 1",
+        "type": "sweep",
+        "suppressed": false
+      },
+      {
+        "feature_id": "Frf715LKiiuX6LV_1",
+        "name": "#featureName",
+        "type": "hole",
+        "suppressed": false
+      },
+      {
+        "feature_id": "Frkg91d8vqrhkgb_1",
+        "name": "Sketch 4",
+        "type": "newSketch",
+        "suppressed": false
+      },
+      {
+        "feature_id": "FRMkLhCw2EOEeD0_1",
+        "name": "Extrude 2",
+        "type": "extrude",
+        "suppressed": false
+      },
+      {
+        "feature_id": "FhUvgiJ1Q5mNo4i_1",
+        "name": "Helix 2",
+        "type": "helix",
+        "suppressed": false
+      },
+      {
+        "feature_id": "F7jTP1MUNgVy8Lu_1",
+        "name": "Sketch 5",
+        "type": "newSketch",
+        "suppressed": false
+      },
+      {
+        "feature_id": "F5bQBF1L4fyX3JG_1",
+        "name": "Sweep 2",
+        "type": "sweep",
+        "suppressed": false
+      },
+      {
+        "feature_id": "FMwYds7RgnD4NYW_1",
+        "name": "Sketch 6",
+        "type": "newSketch",
+        "suppressed": false
+      },
+      {
+        "feature_id": "FzaHgDQAtxCA0hF_1",
+        "name": "Extrude 3",
+        "type": "extrude",
+        "suppressed": false
+      },
+      {
+        "feature_id": "FpQbl0leOaa2mqD_1",
+        "name": "Fillet 1",
+        "type": "fillet",
+        "suppressed": false
+      },
+      {
+        "feature_id": "FUlEzQJabBomxyu_1",
+        "name": "Sketch 7",
+        "type": "newSketch",
+        "suppressed": false
+      },
+      {
+        "feature_id": "FleT1pPOPV9KdLg_1",
+        "name": "Extrude 4",
+        "type": "extrude",
+        "suppressed": false
+      }
+    ],
+    "parts": [
+      {
+        "part_id": "JHD",
+        "name": "Part 1",
+        "state": "IN_PROGRESS"
+      },
+      {
+        "part_id": "JUD",
+        "name": "Curve 1",
+        "state": "IN_PROGRESS"
+      },
+      {
+        "part_id": "JgD",
+        "name": "Curve 2",
+        "state": "IN_PROGRESS"
+      }
+    ],
+    "configurations": []
+  },
+  "source_references": [
+    "Onshape Document cd77405769069876e917b992"
+  ],
+  "unknowns": [
+    "Raw material grade and heat treatment (not specified on drawing)",
+    "General surface roughness Ra value (box left blank on drawing)",
+    "Batch quantity and initial stock form (bar vs. forging)"
+  ],
+  "confidence": "High for external/internal macro geometry; UNKNOWN for supplementary manufacturing digits d6-d9 without process assumptions."
+}

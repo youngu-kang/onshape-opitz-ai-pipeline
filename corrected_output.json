@@ -1,0 +1,51 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-11-12T19:49:10.015991+00:00",
+  "human_feedback_applied": true,
+  "opitz_classification": {
+    "proposed_form_code": "1-5-5-3-2",
+    "supplementary_code": "UNKNOWN-UNKNOWN-UNKNOWN-UNKNOWN",
+    "digit_reasoning": [
+      {
+        "digit": "d1",
+        "assigned_digit": "1",
+        "cad_feature_evidence": "overall_length_mm is 210.0 and maximum outer diameter is 100.0, giving L/D = 2.1, which falls in the range 0.5 < L/D < 3.",
+        "uncertainty": "low"
+      },
+      {
+        "digit": "d2",
+        "assigned_digit": "5",
+        "cad_feature_evidence": "External profile is stepped at both ends and includes screw threads on the right-end shaft, corresponding to 'Stepped Both Ends \u2014 Thread'.",
+        "uncertainty": "low"
+      },
+      {
+        "digit": "d3",
+        "assigned_digit": "5",
+        "cad_feature_evidence": "Internal profile features bores stepped on both ends and includes internal threading/tapped features, corresponding to 'Stepped Both Ends \u2014 Thread'.",
+        "uncertainty": "low"
+      },
+      {
+        "digit": "d4",
+        "assigned_digit": "3",
+        "cad_feature_evidence": "The part features a 4.1 mm external slot/keyway at the left end, corresponding to 'External Groove and/or Slot'.",
+        "uncertainty": "low"
+      },
+      {
+        "digit": "d5",
+        "assigned_digit": "2",
+        "cad_feature_evidence": "Auxiliary axial holes of \u00d83.52 mm are arranged on a Pitch Circle Diameter (pcd_mm = 70.0), corresponding to 'Axial on Pitch Circle Diameter'.",
+        "uncertainty": "low"
+      }
+    ]
+  },
+  "redacted_api_evidence": {
+    "method": "POST",
+    "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+    "request_headers": {
+      "Content-Type": "application/json",
+      "x-goog-api-key": "AQ.Ab8***[REDACTED]"
+    },
+    "status_code": 200,
+    "payload_bytes": 12608
+  }
+}

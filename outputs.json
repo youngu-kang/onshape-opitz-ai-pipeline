@@ -1,0 +1,122 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-11-12T19:49:00.925366+00:00",
+  "opitz_classification": {
+    "proposed_form_code": "1-5-4-5-2",
+    "supplementary_code": "UNKNOWN-UNKNOWN-UNKNOWN-UNKNOWN",
+    "digit_reasoning": [
+      {
+        "digit": "d1",
+        "assigned_digit": "1",
+        "cad_feature_evidence": "overall_length_mm is 210.0 and principal maximum diameter is 100.0, yielding L/D = 210.0 / 100.0 = 2.1, which falls in the range 0.5 < L/D < 3.",
+        "uncertainty": "low"
+      },
+      {
+        "digit": "d2",
+        "assigned_digit": "5",
+        "cad_feature_evidence": "The part is stepped on both ends with external threads present (right_external_shaft has a threaded length of 125.0 mm). Per precedence rule 1, 'Stepped Both Ends \u2014 Thread' overrides plain stepped elements.",
+        "uncertainty": "low"
+      },
+      {
+        "digit": "d3",
+        "assigned_digit": "4",
+        "cad_feature_evidence": "The internal bores include counterbores, step bores, and inner/axial bores on both ends (e.g., right_counterbore and left_axial_bore), indicating internal shape features stepped on both ends with no internal thread or groove.",
+        "uncertainty": "low"
+      },
+      {
+        "digit": "d4",
+        "assigned_digit": "5",
+        "cad_feature_evidence": "The manifest indicates plane surface machining, including a left_end_keyway_or_slot (width 4.1 mm), categorizing it under external plane surface/slot/spline.",
+        "uncertainty": "low"
+      },
+      {
+        "digit": "d5",
+        "assigned_digit": "2",
+        "cad_features_evidence": "The manifest lists axial_bolt_circle_holes with diameter 3.52 mm on a pcd_mm of 70.0, which corresponds to auxiliary holes: Axial on Pitch Circle Diameter.",
+        "uncertainty": "low"
+      }
+    ]
+  },
+  "redacted_api_evidence": {
+    "onshape_calls": [
+      {
+        "method": "GET",
+        "url": "https://cad.onshape.com/api/v6/documents/cd77405769069876e917b992",
+        "request_headers": {
+          "Accept": "application/json;charset=UTF-8;qs=0.09",
+          "Content-Type": "application/json",
+          "Date": "Thu, 12 Nov 2026 19:48:54 GMT",
+          "On-Nonce": "BWuCZkP5weiqFbNkds0UAl76r",
+          "Authorization": "On on_l***pTyn:HmacSHA256:AGPCmV***[REDACTED]"
+        },
+        "status_code": 200,
+        "response_headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "X-Request-ID": "a467afe3baa8225c786a70be3b6c40b0",
+          "X-Rate-Limit-Remaining": "3000"
+        }
+      },
+      {
+        "method": "GET",
+        "url": "https://cad.onshape.com/api/v6/partstudios/d/cd77405769069876e917b992/w/c85982646dfd77a74797dc62/e/858ca7083775f4bd45badbac/features",
+        "request_headers": {
+          "Accept": "application/json;charset=UTF-8;qs=0.09",
+          "Content-Type": "application/json",
+          "Date": "Thu, 12 Nov 2026 19:48:55 GMT",
+          "On-Nonce": "F7Lm1FqJqiJVE0zLIetjVCmTV",
+          "Authorization": "On on_l***pTyn:HmacSHA256:Tan1Oz***[REDACTED]"
+        },
+        "status_code": 200,
+        "response_headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "X-Request-ID": "802d4ba68b5057adf65fe6ba30bc8c3f",
+          "X-Rate-Limit-Remaining": "66"
+        }
+      },
+      {
+        "method": "GET",
+        "url": "https://cad.onshape.com/api/v6/parts/d/cd77405769069876e917b992/w/c85982646dfd77a74797dc62/e/858ca7083775f4bd45badbac",
+        "request_headers": {
+          "Accept": "application/json;charset=UTF-8;qs=0.09",
+          "Content-Type": "application/json",
+          "Date": "Thu, 12 Nov 2026 19:48:55 GMT",
+          "On-Nonce": "5MDHkajtDoCfkoJfn027Vw2La",
+          "Authorization": "On on_l***pTyn:HmacSHA256:nhJd+p***[REDACTED]"
+        },
+        "status_code": 200,
+        "response_headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "X-Request-ID": "fc849442b7e0914d27195ab235ace066",
+          "X-Rate-Limit-Remaining": "500"
+        }
+      },
+      {
+        "method": "GET",
+        "url": "https://cad.onshape.com/api/v6/elements/d/cd77405769069876e917b992/w/c85982646dfd77a74797dc62/e/858ca7083775f4bd45badbac/configuration",
+        "request_headers": {
+          "Accept": "application/json;charset=UTF-8;qs=0.09",
+          "Content-Type": "application/json",
+          "Date": "Thu, 12 Nov 2026 19:48:55 GMT",
+          "On-Nonce": "7zuyxbSI6oEve0AIGXi5Y9bqY",
+          "Authorization": "On on_l***pTyn:HmacSHA256:cb6TuI***[REDACTED]"
+        },
+        "status_code": 200,
+        "response_headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "X-Request-ID": "877bc90314730cae92d774dc8c9ff6d9",
+          "X-Rate-Limit-Remaining": "3000"
+        }
+      }
+    ],
+    "ai_submission": {
+      "method": "POST",
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "request_headers": {
+        "Content-Type": "application/json",
+        "x-goog-api-key": "AQ.Ab8***[REDACTED]"
+      },
+      "status_code": 200,
+      "payload_bytes": 9725
+    }
+  }
+}

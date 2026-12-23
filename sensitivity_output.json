@@ -1,0 +1,52 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-11-12T19:49:36.678448+00:00",
+  "test_case": "L_320mm_L_over_D_3_2",
+  "expected_form_code": "2-2-7-3-2",
+  "opitz_classification": {
+    "proposed_form_code": "2-5-5-5-2",
+    "supplementary_code": "UNKNOWN-UNKNOWN-UNKNOWN-UNKNOWN",
+    "digit_reasoning": [
+      {
+        "digit": "d1",
+        "assigned_digit": "2",
+        "cad_feature_evidence": "overall_length_mm = 320.0, max principal diameter = 100.0, so L/D = 320 / 100 = 3.2 (which is >= 3). Rotational Part, L/D >= 3.",
+        "uncertainty": "low"
+      },
+      {
+        "digit": "d2",
+        "assigned_digit": "5",
+        "cad_feature_evidence": "Stepped profile on both ends with external thread (right_external_shaft has a threaded length of 125.0 mm). Precedence rule: Thread on stepped ends overrides plain stepped elements (Code 5: Stepped Both Ends \u2014 Thread).",
+        "uncertainty": "low"
+      },
+      {
+        "digit": "d3",
+        "assigned_digit": "5",
+        "cad_feature_evidence": "Bores include a right counterbore, internal step bore, through/inner bore, and left axial bore, indicating stepped internal shape on both ends along with internal thread/threading elements. Code 5: Stepped Both Ends \u2014 Thread.",
+        "uncertainty": "medium"
+      },
+      {
+        "digit": "d4",
+        "assigned_digit": "5",
+        "cad_feature_evidence": "Includes a left_end_keyway_or_slot (width 4.1 mm, depth 23.0 mm) along with external plane/slot features. Code 5: External Plane Surface/Slot/Spline.",
+        "uncertainty": "low"
+      },
+      {
+        "digit": "d5",
+        "assigned_digit": "2",
+        "cad_feature_evidence": "Axial bolt circle holes present with diameter 3.52 mm on a pitch circle diameter (pcd_mm) of 70.0 mm. Code 2: Axial on Pitch Circle Diameter.",
+        "uncertainty": "low"
+      }
+    ]
+  },
+  "redacted_api_evidence": {
+    "method": "POST",
+    "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+    "request_headers": {
+      "Content-Type": "application/json",
+      "x-goog-api-key": "AQ.Ab8***[REDACTED]"
+    },
+    "status_code": 200,
+    "payload_bytes": 9923
+  }
+}
