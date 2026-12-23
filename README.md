@@ -1,41 +1,36 @@
-# Onshape-to-OPITZ AI Classification Pipeline
+# onshape-opitz-ai-pipeline
 
-An automated, reproducible Python pipeline that extracts geometric data from 3D CAD models in **Onshape** via the REST API and uses a generative AI model (**Gemini API**) to classify rotational parts into **OPITZ manufacturing form codes** under a human-in-the-loop verification workflow.
+Python script that pulls part geometry and metadata from Onshape via the REST API, converts it into a structured JSON manifest, and uses the Gemini API to propose 5-digit OPITZ form codes (`d1-d5`).
 
-Developed as part of the *Advanced Production System Design (CO-581-B)* course at Constructor University Bremen (Fall 2026).
+## How it works
+1. `cad_to_opitz.py` fetches part studio features and metadata from Onshape and combines them with verified drawing dimensions (`manifest.json`).
+2. Sends the manifest along with the OPITZ rules to Gemini API (`outputs.json`).
+3. Runs a follow-up human feedback round to fix misclassified digits (`corrected_output.json`).
+4. `run_sensitivity.py` tests how the code responds when part length is increased from 210 mm to 320 mm (`L/D`: 2.1 -> 3.2).
 
----
+## Results (APSD-LATHE)
+- **Manual baseline:** `1-5-5-3-2`
+- **AI initial output:** `1-5-4-5-2` (3/5 digits matched; missed internal thread precedence on `d3` and over-generalized the slot on `d4`)
+- **After human feedback:** `1-5-5-3-2` (5/5 matched)
+- **Sensitivity test (`L = 320 mm`):** `d1` shifted from `1` to `2` as expected.
 
-## 📌 Overview
+## Files
+- `cad_to_opitz.py` - Main pipeline (Onshape API + Gemini API + feedback round)
+- `run_sensitivity.py` - Sensitivity test script
+- `manifest.json` - Extracted CAD feature manifest
+- `outputs.json` - Initial AI classification output (API keys redacted)
+- `corrected_output.json` - Output after human feedback
+- `sensitivity_input.json` / `sensitivity_output.json` - Test case data
 
-Traditional Computer-Aided Process Planning (CAPP) relies heavily on manual interpretation of 2D engineering drawings to assign group technology codes such as OPITZ. This project bridges CAD and AI by:
-1. Retrieving structured geometric and feature metadata directly from an authorized Onshape document.
-2. Transforming extracted data into a standardized, machine-readable JSON manifest.
-3. Querying a generative AI engine with explicit OPITZ rule sets and labeled examples to propose digit-by-digit form codes (`d1–d5`).
-4. Auditing AI outputs against a frozen human baseline and conducting geometric sensitivity tests.
+## Setup
+Set the required environment variables before running (credentials are not included in this repo):
+- `ONSHAPE_BASE_URL`
+- `ONSHAPE_ACCESS_KEY`
+- `ONSHAPE_SECRET_KEY`
+- `AI_ENDPOINT_URL`
+- `AI_API_KEY`
 
----
-
-## 🛠️ Tech Stack
-
-- **CAD Platform:** Onshape (Parametric 3D Modeling & REST API)
-- **Programming Language:** Python 3.x
-- **Libraries:** `requests`, `json`, `os`, `python-dotenv`
-- **AI Engine:** Google Gemini API (contextual prompting with structured rule sets)
-- **Manufacturing Standard:** OPITZ Classification System (Form Code `d1–d5`)
-
----
-
-## 🏗️ Workflow Architecture
-
-```text
-Onshape 3D CAD Model (APSD-LATHE)
-        │
-        ▼  (Onshape REST API / Python)
-Structured Feature Manifest (JSON)
-        │
-        ▼  (Gemini API + OPITZ Rules & Few-Shot Examples)
-Initial AI OPITZ Code Proposal (d1–d5)
-        │
-        ▼  (Human-in-the-Loop Verification & Sensitivity Test)
-Final Verified Code & Audit Log
+Then run:
+```bash
+python cad_to_opitz.py
+python run_sensitivity.py
